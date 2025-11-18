@@ -1,0 +1,16 @@
+notepad .gitignore
+```
+
+Quando o Notepad abrir, **cole isto**:
+```
+node_modules/
+.env
+.env.local
+.env.*.local
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.qodo/
